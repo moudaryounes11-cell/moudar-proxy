@@ -1,0 +1,12 @@
+{
+  "name": "moudar-llm-proxy",
+  "version": "1.0.0",
+  "description": "Proxy sécurisé MOUDAR® vers API Anthropic",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
